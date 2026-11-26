@@ -41,7 +41,7 @@ All pages include controls to increase or decrease font size, enable high-contra
 
 ## Published Link
 
- https://diogo-vieira-da-silva.github.io/Projeto_Web/
+ https://diogo-vieira-da-silva.github.io/Web/
 
 -----------------------------------------------------------------------------------TRADUÇÃO-------------------------------------------------------------------------------------
 
@@ -88,7 +88,7 @@ Todas as páginas incluem controles para aumentar ou diminuir a fonte, ativar al
 
 ## Link de publicação
 
- https://diogo-vieira-da-silva.github.io/Projeto_Web/
+ https://diogo-vieira-da-silva.github.io/Web/
 
 -----------------------------------------------------------------------------------TRADUCCÍON-----------------------------------------------------------------------------------
 
@@ -135,4 +135,4 @@ Todas las páginas incluyen controles para aumentar o disminuir el tamaño de la
 
 ## Enlace de publicación
 
- https://diogo-vieira-da-silva.github.io/Projeto_Web/
+ https://diogo-vieira-da-silva.github.io/Web/
